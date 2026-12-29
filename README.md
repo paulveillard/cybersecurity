@@ -597,6 +597,7 @@ Repository | Description
 - [Hudson Rock - Free Cybercrime Intelligence Toolset](https://www.hudsonrock.com/threat-intelligence-cybercrime-tools) - Free cybercrime intelligence toolset to check if a specific digital asset was compromised in global Infostealer malware attacks.
 - [Dark Radar](https://investigation.darkradar.com/investigate) - Free infostealer leak search for domains, emails and usernames, with a free API.
 - [QuorumProof 2026 MSP Vendor-Failure & Proof Index](https://quorumproof.com/index-2026/) - Public open-JSON security benchmark tracking 510 MSP/RMM CISA KEVs, 18,340 regulatory breach filings, 90 SEC Form 8-K disclosures, a 2,500-domain SMB DMARC audit, and 275 security.txt probes.
+- [Vetter](https://vetter.sh/) - Hourly IP blocklists built from attacks on the publisher's infrastructure and decoy sensors: web exploit attempts, login brute force, port scans and bad bots.
 
 ## Social Engineering
 
