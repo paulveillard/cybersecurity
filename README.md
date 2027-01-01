@@ -598,6 +598,7 @@ Repository | Description
 - [Dark Radar](https://investigation.darkradar.com/investigate) - Free infostealer leak search for domains, emails and usernames, with a free API.
 - [QuorumProof 2026 MSP Vendor-Failure & Proof Index](https://quorumproof.com/index-2026/) - Public open-JSON security benchmark tracking 510 MSP/RMM CISA KEVs, 18,340 regulatory breach filings, 90 SEC Form 8-K disclosures, a 2,500-domain SMB DMARC audit, and 275 security.txt probes.
 - [Vetter](https://vetter.sh/) - Hourly IP blocklists built from attacks on the publisher's infrastructure and decoy sensors: web exploit attempts, login brute force, port scans and bad bots.
+- [Scanify](https://scanify.to/) - Checks a link, file or IP address for signs of phishing and malware. A link check shows the redirects, domain age and a screenshot of the page. One scan a day is free without an account.
 
 ## Social Engineering
 
